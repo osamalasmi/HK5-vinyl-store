@@ -26,3 +26,13 @@ function vinyl_child_enqueue_styles() {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'vinyl_child_enqueue_styles', 40 );
+
+/**
+ * Show the top bar with the opening hours above the header.
+ *
+ * Loads template-parts/top-bar.php from the child theme.
+ */
+function vinyl_child_top_bar() {
+	get_template_part( 'template-parts/top-bar' );
+}
+add_action( 'storefront_before_header', 'vinyl_child_top_bar' );

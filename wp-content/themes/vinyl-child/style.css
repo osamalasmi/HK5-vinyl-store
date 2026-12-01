@@ -3,6 +3,66 @@ Theme Name:  Vinyl Child
 Template:    storefront
 Description: Child theme for the Vinyl record store.
 Author:      Osama Alasmi
-Version:     1.0.0
+Version:     1.0.2
 Text Domain: vinyl-child
 */
+
+/* ==========================================================
+   Colors
+   ========================================================== */
+
+:root {
+    --vinyl-black: #1a1a1a;
+    --vinyl-orange: #d35400;
+    --vinyl-orange-dark: #a84300;
+    --vinyl-white: #ffffff;
+}
+
+/* ==========================================================
+   Header
+   ========================================================== */
+
+.site-header {
+    background-color: var(--vinyl-black);
+}
+
+.site-header .site-title a,
+.site-header .site-description,
+.main-navigation ul li a {
+    color: var(--vinyl-white);
+}
+
+/* ==========================================================
+   Buttons
+   ========================================================== */
+
+button,
+.button,
+input[type="submit"] {
+    background-color: var(--vinyl-orange);
+    border-color: var(--vinyl-orange);
+    color: var(--vinyl-white);
+}
+
+button:hover,
+.button:hover,
+input[type="submit"]:hover {
+    background-color: var(--vinyl-orange-dark);
+    border-color: var(--vinyl-orange-dark);
+}
+
+/* ==========================================================
+   Top bar
+   ========================================================== */
+
+.vinyl-top-bar {
+    background-color: var(--vinyl-orange);
+    color: var(--vinyl-white);
+    font-size: 0.875em;
+    padding: 0.5em 0;
+    text-align: center;
+}
+
+.vinyl-top-bar__text {
+    margin: 0;
+}
