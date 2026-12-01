@@ -39,3 +39,9 @@ docker compose exec -T db mariadb -u vinyl -pvinyl vinyl < database/vinyl.sql
 ## Documenten
 
 Zie de map `docs`.
+
+## Plugins
+
+- WooCommerce (webshop)
+- bbPress (forum)
+- UpdraftPlus (back-ups)
