@@ -44,4 +44,5 @@ Zie de map `docs`.
 
 - WooCommerce (webshop)
 - bbPress (forum)
+- Cookie Compliance for WordPress (cookiemelding)
 - UpdraftPlus (back-ups)
