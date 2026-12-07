@@ -9,6 +9,7 @@ wp-content/uploads/
 wp-content/upgrade/
 wp-content/updraft/
 wp-content/cache/
+wp-content/index.php
 
 # Systeem
 .DS_Store
@@ -18,3 +19,5 @@ Thumbs.db
 # Claude Code
 CLAUDE.md
 .claude/
+
+
