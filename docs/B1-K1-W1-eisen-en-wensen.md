@@ -5,8 +5,12 @@
 - De klant is platenzaak Vinyl van vader en zoon Stegemann. Zij weten niets van ICT.
 - Het doel is meer klanten bereiken en meer verkopen aan consumenten.
 - Ik bouw een kleine website met een webshop en een forum.
-- Ik gebruik WordPress als CMS. Ik werk alleen.
+- Ik gebruik WordPress als CMS. Ik heb ook naar Joomla en Magento gekeken. Magento is te zwaar voor een kleine winkel. Joomla heeft minder kant-en-klare plugins voor een webshop en een forum samen. WordPress heeft WooCommerce en bbPress, en de familie kan het makkelijk zelf beheren. Ik werk alleen.
 - Ik heb dit vak drie keer per week. Daarom houd ik de site klein.
+- De site is in het Nederlands, want de klanten zijn Nederlands.
+- De site draait lokaal in Docker. Echte hosting valt buiten dit project.
+- Mail werkt lokaal niet. Klanten kiezen zelf een wachtwoord bij het registreren.
+- Voor nu gebruik ik een testbetaling (rembours). Betalen met iDEAL is wens W5.
 
 ## Functionele eisen
 
@@ -41,8 +45,19 @@ Dit maak ik alleen als er tijd over is.
 | W4 | Nieuwsbrief |
 | W5 | Echte betaling met iDEAL |
 
+## Buiten scope
+
+Dit hoort niet bij dit project:
+
+- Echte hosting en een domeinnaam
+- Verzendkosten en koppeling met een vervoerder
+- Een app voor telefoon
+- Een demo of instructiefilmpje voor de familie. Dat hoort bij werkproces presenteren (B1-K2-W2), en dat hoort niet bij mijn werkprocessen.
+
 ## Wijzigingen
 
 | Datum | Wijziging |
 | --- | --- |
 | 23 nov 2026 | Eisen kleiner gemaakt. Ik heb het vak maar drie keer per week. Filteren en forumbeheer zijn wensen geworden. |
+| 8 dec 2026 | Taal, hosting, mail en buiten scope toegevoegd. |
+| 8 dec 2026 | Keuze CMS onderbouwd. Demo of filmpje uit de casus bij buiten scope gezet. |
