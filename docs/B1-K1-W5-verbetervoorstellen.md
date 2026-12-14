@@ -2,15 +2,15 @@
 
 ## Bronnen
 
-Ik heb de site zelf getest en ik vraag feedback aan Jan en aan een klasgenoot. Uit die drie dingen haal ik mijn verbetervoorstellen.
+Ik heb de site zelf getest en ik heb feedback gevraagd aan Jan en aan een klasgenoot. Uit die drie dingen haal ik mijn verbetervoorstellen.
 
 | Bron | Datum | Wat |
 | --- | --- | --- |
 | Mijn eigen test | 3 en 7 dec 2026 | Ik heb de site getest als klant, als bezoeker en als beheerder. |
-| Jan (docent) | [datum] | [nog invullen] |
+| Jan (docent) | 14 dec 2026 | Feedback op de site in de les. |
 | Klasgenoot | [datum] | [naam] [nog invullen] |
 
-De site draait lokaal in Docker. Zodat Jan en mijn klasgenoot hem ook kunnen testen heb ik hem bereikbaar gemaakt met een Cloudflare-tunnel.
+De site draait lokaal in Docker. Zodat anderen hem ook kunnen testen heb ik hem bereikbaar gemaakt met een Cloudflare-tunnel.
 
 ## Wat ik zelf getest heb
 
@@ -36,8 +36,9 @@ T1, T2, T3 en T9 heb ik meteen opgelost tijdens het testen. Die staan daarom nie
 
 | Nr | Wat zei Jan | Wat heb ik terug gevraagd | Wat zei hij toen |
 | --- | --- | --- | --- |
-| D1 | | | |
-| D2 | | | |
+| D1 | Het design kan mooier. De site ziet er nog kaal uit. | - | - |
+| D2 | De homepage is leeg. Er staat alleen een standaard bericht. | - | - |
+| D3 | Bij inloggen staan twee formulieren naast elkaar, inloggen en registreren. Dat is verwarrend. Eén formulier is beter voor gebruikers. | - | - |
 
 ## Feedback van klasgenoot
 
@@ -50,17 +51,19 @@ T1, T2, T3 en T9 heb ik meteen opgelost tijdens het testen. Die staan daarom nie
 
 | Nr | Voorstel | Komt van | Prioriteit | Uren | Wanneer |
 | --- | --- | --- | --- | --- | --- |
-| V1 | Een echte homepage maken met een paar platen en een link naar het forum. | T8 | Must | 1 | Sprint 2 |
+| V1 | Een echte homepage maken met een paar platen en een link naar het forum. | T8, D2 | Must | 1 | Sprint 2 |
 | V2 | Winkelwagen in de header wit maken in style.css. | T10 | Should | 1 | Sprint 2 |
 | V3 | De taal van de site op Nederlands zetten. | T11 | Should | 1 | Sprint 2 |
 | V4 | De hoes van Miles Davis vervangen door een eigen plaatje. | T12 | Must | 1 | Sprint 2 |
 | V5 | Reageren op het forum testen. | T6 | Must | 1 | Sprint 2 |
 | V6 | Mail instellen met WP Mail SMTP zodat klanten wel mails krijgen. | T3 | Could | 2 | Als de site online staat |
 | V7 | Een echte cronjob op de server zetten in plaats van WP-Cron. | T13 | Could | 1 | Als de site online staat |
-| V8 | [voorstel uit feedback Jan] | D1 | | | |
-| V9 | [voorstel uit feedback klasgenoot] | K1 | | | |
+| V8 | Het design mooier maken in het child theme: een grote afbeelding bovenaan de homepage, meer ruimte tussen de onderdelen en duidelijkere koppen. | D1 | Should | 2 | Sprint 2 |
+| V9 | Op My account eerst alleen het inlogformulier laten zien, met een link "Nog geen account? Registreer". Met een klein stukje code in het child theme. | D3 | Should | 2 | Sprint 2 |
 
 V2, V3 en V4 zijn klein, dus die doe ik samen in één taak.
+
+V1 komt uit mijn eigen test en uit de feedback van Jan. Daarom heeft die de hoogste prioriteit.
 
 V6 en V7 doe ik nu niet. Die werken alleen op een echte server en de site draait nu nog lokaal.
 
@@ -71,6 +74,8 @@ V6 en V7 doe ik nu niet. Die werken alleen op een echte server en de site draait
 | Sprint 2 | V1, samen met de kaart Home en Contact | 1 |
 | Sprint 2 | V2, V3 en V4 als één taak "Kleine verbeteringen" | 1 |
 | Sprint 2 | V5, samen met het testen van mijn klasgenoot | 1 |
+| Sprint 2 | V8, het design mooier maken | 2 |
+| Sprint 2 | V9, één formulier bij inloggen | 2 |
 | Product backlog | V6 en V7 | 3 |
 
-Deze planning heb ik op [datum] met Jan besproken.
+Ik heb deze planning nog niet met Jan besproken, omdat ik hem een tijd niet zie. Ik stuur hem de planning via Teams.

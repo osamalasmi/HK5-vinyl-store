@@ -7,7 +7,7 @@
 | Ik heb mijn planning aangepast toen ik achterliep | 23 en 30 nov | Ik had het vak maar drie keer per week en liep een week achter. Ik heb toen het project kleiner gemaakt, maar alle eisen uit de casus bleven erin. Daarna heb ik het bord omgezet naar een product backlog en sprints. |
 | Ik snap wat ik gebouwd heb | 1 dec | Ik heb het child theme bestand voor bestand gemaakt. Ik kan uitleggen waarom ik een enqueue gebruik, wat een hook is en waarom de top bar een template part is. |
 | Ik heb problemen zelf opgelost tijdens het testen | 3 dec | /my-account gaf een 404, de site stond op Coming soon en de wachtwoordmail kwam niet aan. Ik heb steeds uitgezocht waar het door kwam en het opgelost. |
-| Ik heb een manier gevonden om feedback te krijgen vanuit huis | 7 dec | De site draait lokaal. Ik heb een Cloudflare-tunnel gebruikt zodat Jan en mijn klasgenoot de site zelf kunnen testen. |
+| Ik heb een manier gevonden om feedback te krijgen vanuit huis | 7 dec | De site draait lokaal. Ik heb een Cloudflare-tunnel gebruikt zodat anderen de site zelf kunnen testen. |
 
 ## Wat kan beter
 
@@ -24,14 +24,14 @@ Ik heb dit project alleen gedaan. Samenwerken ging vooral met Jan en met mijn kl
 
 | | Situatie |
 | --- | --- |
-| Goed | [nog invullen na de feedback] |
-| Kan beter | [nog invullen na de feedback] |
+| Goed | Jan gaf in de les van 14 dec feedback op de site. Ik heb zijn drie punten meteen omgezet in verbetervoorstellen (V1, V8 en V9). |
+| Kan beter | Ik heb in de les niet doorgevraagd wat Jan precies bedoelde met een mooier design. Daarna zag ik hem een tijd niet. Nu heb ik het zelf ingevuld. Volgende keer vraag ik meteen door. |
 
 ## Feedback die ik kreeg
 
 | Van | Feedback | Wat heb ik terug gevraagd | Wat doe ik ermee |
 | --- | --- | --- | --- |
-| Jan | | | |
+| Jan | Het design kan mooier, de homepage is leeg en twee formulieren bij inloggen is verwarrend. Eén formulier is beter voor gebruikers. | Niets, dat had ik wel moeten doen (zie Samenwerking). | Ik maak een echte homepage (V1), maak het design mooier (V8) en laat eerst alleen inloggen zien (V9). |
 | [naam klasgenoot] | | | |
 
 ## Feedback die ik gaf
@@ -46,6 +46,7 @@ Ik heb dit project alleen gedaan. Samenwerken ging vooral met Jan en met mijn kl
 | --- | --- |
 | Bij het volgende project lever ik de planning op tijd in. | In de eerste les maak ik meteen de backlog en het bord, en ik zet de deadline in mijn agenda. |
 | Ik vraag eerder feedback. | Na elke sprint vraag ik feedback aan de docent of een klasgenoot, en niet pas aan het einde. |
+| Ik vraag door als feedback niet duidelijk is. | Als iemand iets vaags zegt, vraag ik meteen wat hij precies bedoelt en schrijf ik het antwoord op. |
 | Ik test volgens een testlijst. | Voor ik ga testen schrijf ik op wat ik ga testen, zodat ik niks oversla. |
 
 ## Wat ik nog niet goed kende
